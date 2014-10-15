@@ -2,7 +2,7 @@
 # emp-debugger package
 
 ## EMP Channel 管理
-   - Channel 管理界面介绍 [[Channel Management Page]] 
+   - [Channel 管理界面介绍](Channel Management Page)
 
 
 ## EMP 模板实时调试插件
