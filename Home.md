@@ -1,6 +1,10 @@
 ![EMP](https://github.com/jcrom/emp-debugger/blob/master/images/emp.png)
 # emp-debugger package
 
+## EMP Channel 管理
+   - Channel 管理界面介绍 [[Channel Management Page]] 
+
+
 ## EMP 模板实时调试插件
 
 emp-debugger 是一个基于socket协议的简单的协调服务器，它主要用于从Client端 下行报文，以及
