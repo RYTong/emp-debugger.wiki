@@ -2,3 +2,6 @@
 # emp-debugger package
 
 ## EMP Channel 管理
+
+### EMP Channel 管理界面
+ 1. 通过Ctrl+Alt+q 来呼出Channel 管理界面
