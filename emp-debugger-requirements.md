@@ -9,5 +9,19 @@
    * CoffeeScript,Atom插件推荐使用CoffeeScript 编写，CoffeeScript 相关参考，[A Cup of coffeeScript XD](http://coffeescript.org/) 或者 [中文咖啡 :)](http://coffee-script.org/)
 
 * 推荐安装Atom插件 (Atom 中直接安装)：
-   * language-erlang
+   * `language-erlang`    erlang 代码着色及补全
+   * `autocomplete-plus`  自动补全提示
+   * `seti-ui`            自定义的主题，扁平化的版面，丰富的文件类型图标
+   * `language-lua `      lua 代码着色
+   * 其他... 太多了 ORZ····
 
+## Atom 插件开发相关
+### Atom 开发文档
+   [Atom 开发教程](https://atom.io/docs/latest/)
+### Atom 开发文档详解
+如果你使用过Atom ，但是对Atom 开发完全陌生，那么在这里详细介绍下开发需要的一些资料:
+* [Customizing Atom](https://atom.io/docs/v0.140.0/customizing-atom) Personal Hack Atom的一些方法
+* [Creating Packages](https://atom.io/docs/v0.140.0/creating-a-package) 如何创建一个Atom 插件包，以及Atom插件包的结构说明
+* [Create Your First Package](https://atom.io/docs/v0.140.0/your-first-package)  创建你的第一个atom package
+
+   
