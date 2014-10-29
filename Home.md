@@ -39,6 +39,11 @@ emp-debugger 是一个基于socket协议的简单的协调服务器，它主要�
 ### 日志显示
 我们可以通过在控制面板中打开日志显示界面，来查看交互的日志内容。
 
+## Developer's Guide
+### Contributing to emp-debugger
+我们非常希望你使用并优化和改进我们的插件，下面是插件开发需要的一些环境 ：）
+- [开发环境](emp debugger requirements)
+
 ## Some Else
 ### collection
 collection-item-panel -> add_collection_view -> collection_child_item_panel
