@@ -1,5 +1,5 @@
 ![EMP](https://github.com/jcrom/emp-debugger/blob/master/images/emp.png)
-# emp-debugger package
+# Emp Debugger package
 
 ## EMP Channel 管理
 
