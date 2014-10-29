@@ -1,16 +1,14 @@
 ![EMP](https://github.com/jcrom/emp-debugger/blob/master/images/emp.png)
-# emp-debugger package
-
-## Change Log
-
-### Channel 操作
+# Emp Debugger Package Change Log
+## Version 0.4.0
+#### Channel 操作
 1. 添加`channel` 的添加，删除，修改操作
 2. 目前`channel` 的 `entry type`只支持 `channel_adapter` 类型，并且可根据配置生成辅助文件
 3. 添加`collection` 的添加，删除，修改操作
 4. 如果未启动app，则对于`channel`的修改后，需要手动导入`channel.conf `配置
 5. 在启动qpp（通过插件启动）的情况下，对于`channel`和`collection`的修改，会即时同步到app中
 
-### App 操作
+#### App 操作
 1. 添加App 创建向导
 2. 可以通过控制页面`(ctrl+alt+s)` 下的`Emp App` 选项下 的 `Create A Emp App(Button)` 來打开向导 
 3. App 创建向导中可以设置 `App Name`， `App Path`， `Ewp Path`
