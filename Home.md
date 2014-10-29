@@ -5,6 +5,9 @@
 ### Getting Started
 * [[Feature|Feature]]
 * [[Quick Started|Quick Started]]
+* [[Change Log|Change Log]]
+
+
 
 
 ## Developer's Guide
