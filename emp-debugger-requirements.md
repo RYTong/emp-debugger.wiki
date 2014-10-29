@@ -19,9 +19,17 @@
 ### Atom 开发文档
    [Atom 开发教程](https://atom.io/docs/latest/)
 ### Atom 开发文档详解
-如果你使用过Atom ，但是对Atom 开发完全陌生，那么在这里详细介绍下开发需要的一些资料:
+如果你使用过Atom ，但是对Atom Package开发完全陌生，那么在这里详细介绍下开发需要的一些资料(描述下列资料时，Atom版本为0.140.0):
 * [Customizing Atom](https://atom.io/docs/v0.140.0/customizing-atom) Personal Hack Atom的一些方法
 * [Creating Packages](https://atom.io/docs/v0.140.0/creating-a-package) 如何创建一个Atom 插件包，以及Atom插件包的结构说明
 * [Create Your First Package](https://atom.io/docs/v0.140.0/your-first-package)  创建你的第一个atom package
+* [Theme Variables](https://atom.io/docs/v0.140.0/theme-variables) Atom theme 的样式说明
+* [Publishing  a Package](https://atom.io/docs/v0.140.0/publishing-a-package#) 发布你的包到apm库
+* [Atom Configuration  Api](https://atom.io/docs/v0.140.0/advanced/configuration) Atom 全局配置使用API
+* [Atom view system](https://atom.io/docs/v0.140.0/advanced/view-system) Atom 的视图系统，页面编写必备知识
+* [Atom API](https://atom.io/docs/api/v0.140.0/Atom#) Atom API 手册
+* [Atom Source](https://github.com/atom) Atom 源码，以及功能包源码
+
+
 
    
