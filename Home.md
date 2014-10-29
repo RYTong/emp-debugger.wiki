@@ -3,14 +3,14 @@
 
 ## User's Guide
 ### Getting Started
-* [[Feature]|Feature]
-* [[Quick Started]|Quick Started]
+* [[Feature|Feature]]
+* [[Quick Started|Quick Started]]
 
 
 ## Developer's Guide
 ### Contributing to emp-debugger
 我们非常希望你使用并优化和改进我们的插件，下面是插件开发需要的一些环境 ：）
-- [开发环境](emp debugger requirements)
+- [[Emp Debugger Requirements|Emp Debugger Requirements]]
 
 ## Some Else
 ### collection
