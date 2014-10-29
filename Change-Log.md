@@ -5,14 +5,14 @@
 
 ### Channel 操作
 1. 添加channel 的添加，删除，修改操作
-2. 目前channel 的 entry type只支持 channel_adapter 类型，并且可根据配置生成辅助文件
+2. 目前channel 的 entry type只支持 `channel_adapter` 类型，并且可根据配置生成辅助文件
 3. 添加collection 的添加，删除，修改操作
 4. 如果未启动app，则对于channel的修改后，需要手动导入channel.conf 配置
 5. 在启动qpp（通过插件启动）的情况下，对于channel和collection的修改，会即时同步到app中
 
 ### App 操作
 1.添加App 创建向导
-2. 可以通过控制页面(ctrl+alt+s) 下的Emp App 选项下 的 Create A Emp App(Button) 來打开向导 
+2. 可以通过控制页面`(ctrl+alt+s)` 下的`Emp App` 选项下 的 `Create A Emp App(Button)` 來打开向导 
 3. App 创建向导中可以设置 App Name， App Path， Ewp Path
 4.创建App 时，若 App Path的base name 是App Name 则不单独为App 创建目录，若果不是，则创建名位App Name的目录
-5. Ewp Path 默认为 /usr/local/lib/ewp， 建议配置，如果置空则需要手动修改configure,iewp,yaws.conf 文件
+5. Ewp Path 默认为 `/usr/local/lib/ewp`， 建议配置，如果置空则需要手动修改`configure,iewp,yaws.conf` 文件
