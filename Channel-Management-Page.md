@@ -8,4 +8,8 @@
      ![Channel Management Page](images/emp_channel_0.png)
  2. 也可以通过之前的中控界（Ctrl+Alt+s）面进入
      ![Channel Debugger Entrance](images/emp_debugger_2.png)
+
+#### Channel 导入
+1. 如果未启动app，则对于channel的修改后，需要手动导入channel.conf 配置
+2. 在启动qpp（通过插件启动）的情况下，对于channel和collection的修改，会即时同步到app中
     
