@@ -1,8 +1,11 @@
 ![EMP](https://github.com/jcrom/emp-debugger/blob/master/images/emp.png)
-# Getting Started
+# Feature
 
-## EMP Channel 管理
-   - [Channel 管理界面介绍](Channel Management Page)
+## Wizard
+### Emp Debugger Wizard
+通过 `ctrl+alt+s` 呼出Emp Debugger 想到页面
+
+
 
 
 ## EMP 模板实时调试插件
