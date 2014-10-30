@@ -1,12 +1,32 @@
 ![EMP](https://github.com/jcrom/emp-debugger/blob/master/images/emp.png)
 # Feature
 
-## Wizard
-### Emp Debugger Wizard
-通过 `ctrl+alt+s` 呼出Emp Debugger 想到页面
+## Debugger
+### New Emp Debugger Wizard (`Linux` `Mac` `Win32`)
+通过 `ctrl+alt+s` 呼出`Emp Debugger` 向导界面 
 
 
+## App Management
+### App 操作管理 (`Linux` `Mac` )
+在 Debugger 向导界面中，添加App管理界面。添加如下功能：
+* App 配置 
+* App 编译 
+* App 启动 
+* App 暂停 
+* App运行时操作：
+   * Channel 导入
+   * 运行时编译App
+   * 运行时Erl 交互
 
+### App 创建向导 (`Linux` `Mac` `Win32`)
+在App管理界面中，通过 `Create A Emp App` 來呼出App创建向导，通过向导，可以容易的创建一个标准V5.3 版本的`Emp App`.
+
+### Channel 管理向导 (`Linux` `Mac` `Win32`)
+在App管理界面中，通过 `Show Channel` 來呼出`Channel` 管理向导，该想到提供的功能点：
+* `Channel`和`Collection`的展示   
+* `Channel`的添加、编辑、删除
+* `Collection`的添加、编辑、删除
+* `Channel` 操作时的辅助代码生成，包括`Erlang文件`、`页面模板`、`Conf文件中的配置`、`模拟数据模板`
 
 ## EMP 模板实时调试插件
 
