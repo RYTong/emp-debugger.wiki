@@ -7,9 +7,9 @@
 向导界面中主要包含页面及脚本调试过程中需要的操作。
 
 ### Debugger 服务
-Emp Debugger 是一个基于socket协议的简单的协调服务器，它主要用于从Client端 下行报文，以及
+`Emp Debugger` 是一个基于socket协议的简单的协调服务器，它主要用于从Client端 下行报文，以及
 从本地文件上行报文。
-我们通过调试服务來与客户端之间进行 调试页面的实时互传，在使用`Emp-Debugger` 与客户端交互功能之前，需要启动`emp-debugger` 的`socket server` , 可以通过`ctrl-alt-s` 来呼出 `Emp Debugger`的中控台，然后可以根据需求来设置对应的服务器
+我们通过调试服务來与客户端之间进行 调试页面的实时互传，在使用`Emp Debugger` 与客户端交互功能之前，需要启动`emp-debugger` 的`socket server` , 可以通过`ctrl-alt-s` 来呼出 `Emp Debugger`的中控台，然后可以根据需求来设置对应的服务器
 Host 和Port。
 
 在默认情况下，Host 为 `All` 包括`Ip`和`localhost`,Port为7003.
