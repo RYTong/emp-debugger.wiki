@@ -14,3 +14,10 @@
 3. App 创建向导中可以设置 `App Name`， `App Path`， `Ewp Path`
 4. 创建App 时，若 `App Path`的base name 是`App Name` 则不单独为App 创建目录，若果不是，则创建名位`App Name`的目录
 5. `Ewp Path` 默认为 `/usr/local/lib/ewp`， 建议配置，如果置空则需要手动修改`configure,iewp,yaws.conf` 文件
+
+## Version 0.3.0
+### 交互式调试工具
+1. 可以通过控制页面`(ctrl+alt+s)` 打开中控平台
+2. 中控平台中可以配置交互服务的启动参数，可以控制交互服务的启停
+3. 添加上送报文、下行报文展示、下行脚本展示的 界面、按键以及快捷键
+4. 添加日志的展现界面，并添加日志的清除、暂停和停止等功能，可以为日志选取不同的颜色:)
