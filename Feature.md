@@ -6,7 +6,7 @@
 通过 `ctrl+alt+s` 呼出`Emp Debugger` 向导界面 .向导界面中包括调试工具以及Emp App操作工具
 向导界面中主要包含页面及脚本调试过程中需要的操作。
 
-### 启动Debugger 服务
+### Debugger 服务
 我们通过调试服务來与客户端之间进行 调试页面的实时互传，在使用`Emp-Debugger` 与客户端交互功能之前，需要启动`emp-debugger` 的`socket server` , 可以通过`ctrl-alt-s` 来呼出 `Emp Debugger`的中控台，然后可以根据需求来设置对应的服务器
 Host 和Port。
 
