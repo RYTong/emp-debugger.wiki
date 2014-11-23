@@ -21,6 +21,11 @@
 4. 创建App 时，若 `App Path`的base name 是`App Name` 则不单独为App 创建目录，若果不是，则创建名位`App Name`的目录
 5. `Ewp Path` 默认为 `/usr/local/lib/ewp`， 建议配置，如果置空则需要手动修改`configure,iewp,yaws.conf` 文件
 
+#### Debugger 优化
+1. 在创建channel时，同步创建的模板文件中添加关联标示，通过表示，你在查看下行报文时，您可以把报文关联到文件实体。
+2. 同时，您在查看下行的脚本文件时，你也可以把下行脚本关联到文件实体。
+3. 如果有多个文件实体可以对应时，会弹出选择框让您选择。
+
 ## Version 0.3.0
 ### 调试服务启动
 1. 可以通过`ctrl-alt-s` 来呼出 `Emp Debugger`的中控台，然后可以根据需求来设置对应的服务器
