@@ -16,5 +16,5 @@
 - [[Emp Debugger Requirements|Emp Debugger Requirements]]
 
 ## Some Else
-### collection
-collection-item-panel -> add_collection_view -> collection_child_item_panel
+### Some About Code
+- [[Programe Structure|Programe Structure]]
