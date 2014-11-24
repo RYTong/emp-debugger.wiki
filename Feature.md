@@ -30,7 +30,7 @@
 如果上送报文为脚本文件，请注意文件后缀需要为`lua`,如果是编辑中的下行报文，则可以直接上送。
 如下图
 
-![Debugger State Panel](https://raw.githubusercontent.com/wiki/RYTong/emp-debugger/images/feature_5.png)
+![Debugger State Panel](https://raw.githubusercontent.com/wiki/RYTong/emp-debugger/images/feature_51.png)
 
                                   图 1-3
 
@@ -65,6 +65,11 @@
 * 暂停日志打印
 * 关闭日志输出
 * 日志输出颜色选择
+
+
+![Debugger State Panel](https://raw.githubusercontent.com/wiki/RYTong/emp-debugger/images/feature_14.png)
+
+                                  图 1-7
 
 ## App Management
 ### App 操作管理 (`Linux` `Mac` )
