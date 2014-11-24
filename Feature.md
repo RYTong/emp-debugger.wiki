@@ -8,7 +8,7 @@
 
 ![Debugger Panel](https://raw.githubusercontent.com/wiki/RYTong/emp-debugger/images/feature_1.png)
 
-                                                           图 1-1
+                                  图 1-1
 
 ### Debugger 服务
 `Emp Debugger` 是一个基于socket协议的简单的协调服务器，它主要用于从Client端 下行报文，以及
@@ -22,7 +22,7 @@
 
 ![Debugger State Panel](https://raw.githubusercontent.com/wiki/RYTong/emp-debugger/images/feature_5.png)
 
-                                                           图 1-2
+                                  图 1-2
 
 ### 上送编辑报文和脚本
 
@@ -32,21 +32,21 @@
 
 ![Debugger State Panel](https://raw.githubusercontent.com/wiki/RYTong/emp-debugger/images/feature_5.png)
 
-                                                           图 1-3
+                                  图 1-3
 
 ### 显示可用的下行报文
 在页面调试过程中，你可以通过调试界面中的 `Enable Views` 按钮，或者 `ctrl-alt-e` 快捷键，来调出可用下行报文的面板，选中需要编辑的页面，可以打开并编码页面内容。对于通过 `Emp Debugger` 插件创建的模板，可以再显示时，显示文件名称。如果不是通过 `Debugger` 插件创建的模板，只会按照显示的顺序编号。如下图：
 
 ![Debugger State Panel](https://raw.githubusercontent.com/wiki/RYTong/emp-debugger/images/feature_11.png)
 
-                                                           图 1-4
+                                  图 1-4
 
 
 如果有多个同名文件，则会进一步显示选择界面：
 
 ![Debugger State Panel](https://raw.githubusercontent.com/wiki/RYTong/emp-debugger/images/feature_12.png)
 
-                                                           图 1-5
+                                  图 1-5
 
 ### 显示可用的下行脚本
 
@@ -55,7 +55,7 @@
 
 ![Debugger State Panel](https://raw.githubusercontent.com/wiki/RYTong/emp-debugger/images/feature_13.png)
 
-                                                           图 1-6
+                                  图 1-6
 
 ### 日志显示
 对于页面调试过程中的Lua 脚本打印（例如 `print("This is a lua log~")`）,我们可以通过打开调试工具的日志面板来查看。
