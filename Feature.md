@@ -112,6 +112,11 @@
 ### App 创建向导 (`Linux` `Mac` `Win32`)
 在App管理界面中，通过 `Create A Emp App` 來呼出App创建向导，通过向导，可以容易的创建一个标准V5.3 版本的`Emp App`.
 
+![New Emp App Wizard](https://raw.githubusercontent.com/wiki/RYTong/emp-debugger/images/feature_8.png)
+
+                                  图 1-12 创建App 向导
+
+
 ### Channel 管理向导 (`Linux` `Mac` `Win32`)
 在App管理界面中，通过 `Show Channel` 來呼出`Channel` 管理向导，该想到提供的功能点：
 * `Channel`和`Collection`的展示   
@@ -119,6 +124,17 @@
 * `Collection`的添加、编辑、删除
 * `Channel` 操作时的辅助代码生成，包括`Erlang文件`、`页面模板`、`Conf文件中的配置`、`模拟数据模板`
 
+![Channel Management](https://raw.githubusercontent.com/wiki/RYTong/emp-debugger/images/emp_channel_0.png)
+
+                                  图 1-13 Channel 管理界面
+
+![Channel Management](https://raw.githubusercontent.com/wiki/RYTong/emp-debugger/images/feature_9.png)
+
+                                  图 1-14 Channel 添加
+
+![Channel Management](https://raw.githubusercontent.com/wiki/RYTong/emp-debugger/images/feature_10.png)
+
+                                  图 1-15 Collection 添加
 
 ## Else 
 ### 将要添加的一些功能
