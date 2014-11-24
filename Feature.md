@@ -72,7 +72,8 @@
                                   图 1-7
 
 ## App Management
-### App 操作管理 (`Linux` `Mac` )
+### App 操作管理 
+#### 本地App 操作 (`Linux` `Mac` )
 在 Debugger 向导界面中，添加App管理界面。添加如下功能：
 * App 配置 
 * App 编译 
@@ -82,6 +83,31 @@
    * Channel 导入
    * 运行时编译App
    * 运行时Erl 交互
+同时，在 `Emp App` 启动时，进行的`Channel/Collection` 操作，会同步到App中。
+
+![Emp App Management Panel](https://raw.githubusercontent.com/wiki/RYTong/emp-debugger/images/feature_3.png)
+
+                                  图 1-8 未启动本地App时
+
+![Start Emp App](https://raw.githubusercontent.com/wiki/RYTong/emp-debugger/images/feature_7.png)
+
+                                  图 1-9 启动本地App时
+
+#### 远程Emp 节点连接(`Linux` `Mac` `win32` )
+对于`Win32` 系统来说，无法像类`Linux`系统一样，启动本地的App， 所以我们提供类似Eclipse 插件的方案，通过`Erl Node` 來连接远程启动的`Emp App` 节点，通过节点连接來同步。同时提供如下功能：
+* Channel 导入
+* 运行时编译App
+* 运行时Erl 交互
+
+同时，在连接 `Emp App` 节点的过程中时，进行的`Channel/Collection` 操作，会同步到远程节点的App中。
+
+![Connect Remote Emp Node Panel](https://raw.githubusercontent.com/wiki/RYTong/emp-debugger/images/feature_3.png)
+
+                                  图 1-10 未连接远程App节点
+
+![Connect Remote Emp Node](https://raw.githubusercontent.com/wiki/RYTong/emp-debugger/images/feature_7.png)
+
+                                  图 1-11 连接远程App节点
 
 ### App 创建向导 (`Linux` `Mac` `Win32`)
 在App管理界面中，通过 `Create A Emp App` 來呼出App创建向导，通过向导，可以容易的创建一个标准V5.3 版本的`Emp App`.
