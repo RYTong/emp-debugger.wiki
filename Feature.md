@@ -101,11 +101,11 @@
 
 同时，在连接 `Emp App` 节点的过程中时，进行的`Channel/Collection` 操作，会同步到远程节点的App中。
 
-![Connect Remote Emp Node Panel](https://raw.githubusercontent.com/wiki/RYTong/emp-debugger/images/feature_3.png)
+![Connect Remote Emp Node Panel](https://raw.githubusercontent.com/wiki/RYTong/emp-debugger/images/feature_4.png)
 
                                   图 1-10 未连接远程App节点
 
-![Connect Remote Emp Node](https://raw.githubusercontent.com/wiki/RYTong/emp-debugger/images/feature_7.png)
+![Connect Remote Emp Node](https://raw.githubusercontent.com/wiki/RYTong/emp-debugger/images/feature_6.png)
 
                                   图 1-11 连接远程App节点
 
