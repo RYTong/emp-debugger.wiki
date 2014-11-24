@@ -6,6 +6,10 @@
 通过 `ctrl+alt+s` 呼出`Emp Debugger` 向导界面 .向导界面中包括调试工具以及Emp App操作工具
 向导界面中主要包含页面及脚本调试过程中需要的操作。
 
+![Debugger Panel](https://raw.githubusercontent.com/wiki/RYTong/emp-debugger/images/feature_1.png)
+
+                                                           图 1-1
+
 ### Debugger 服务
 `Emp Debugger` 是一个基于socket协议的简单的协调服务器，它主要用于从Client端 下行报文，以及
 从本地文件上行报文。
@@ -14,20 +18,44 @@
 
 在默认情况下，Host 为 `All` 包括`Ip`和`localhost`,Port为7003.
 
-设置完成直通通过`Start Server `按钮来启动服务。
+设置完成直通通过`Start Server `按钮来启动服务。如上图。
 
-### 显示可用的下行报文
-在页面调试过程中，你可以通过调试界面中的 `Enable Views` 按钮，或者 `ctrl-alt-e` 快捷键，来调出可用下行报文的面板，选中需要编辑的页面，可以打开并编码页面内容。
+![Debugger State Panel](https://raw.githubusercontent.com/wiki/RYTong/emp-debugger/images/feature_5.png)
 
-### 显示可用的下行脚本
-
-因为页面中有引用`Lua`脚本, 所以在交互时，Client 会发送脚本内容，可以通过 `Enable Lua` 按键，或者`ctrl-alt-u` 快捷键 來
-查看可用的下行脚本。
+                                                           图 1-2
 
 ### 上送编辑报文和脚本
 
 如果当前的Editor 中是需要调试的页面，那么你可以通过`Live Preview` 按键，或者 `ctrl-alt-d` 快捷键來上送当前编辑页面内的报文，如果上送报文为页面文件，请注意文件后缀需要为`xhtml`，
 如果上送报文为脚本文件，请注意文件后缀需要为`lua`,如果是编辑中的下行报文，则可以直接上送。
+如下图
+
+![Debugger State Panel](https://raw.githubusercontent.com/wiki/RYTong/emp-debugger/images/feature_5.png)
+
+                                                           图 1-3
+
+### 显示可用的下行报文
+在页面调试过程中，你可以通过调试界面中的 `Enable Views` 按钮，或者 `ctrl-alt-e` 快捷键，来调出可用下行报文的面板，选中需要编辑的页面，可以打开并编码页面内容。对于通过 `Emp Debugger` 插件创建的模板，可以再显示时，显示文件名称。如果不是通过 `Debugger` 插件创建的模板，只会按照显示的顺序编号。如下图：
+
+![Debugger State Panel](https://raw.githubusercontent.com/wiki/RYTong/emp-debugger/images/feature_11.png)
+
+                                                           图 1-4
+
+
+如果有多个同名文件，则会进一步显示选择界面：
+
+![Debugger State Panel](https://raw.githubusercontent.com/wiki/RYTong/emp-debugger/images/feature_12.png)
+
+                                                           图 1-5
+
+### 显示可用的下行脚本
+
+因为页面中有引用`Lua`脚本, 所以在交互时，Client 会发送脚本内容，可以通过 `Enable Lua` 按键，或者`ctrl-alt-u` 快捷键 來
+查看可用的下行脚本。同上述的页面相同，如果有多个同名 的脚本文件，则在选择之后，会进一步提示选择指定文件。
+
+![Debugger State Panel](https://raw.githubusercontent.com/wiki/RYTong/emp-debugger/images/feature_13.png)
+
+                                                           图 1-6
 
 ### 日志显示
 对于页面调试过程中的Lua 脚本打印（例如 `print("This is a lua log~")`）,我们可以通过打开调试工具的日志面板来查看。
