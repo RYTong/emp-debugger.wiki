@@ -119,9 +119,9 @@
 
 ### Channel 管理向导 (`Linux` `Mac` `Win32`)
 在App管理界面中，通过 `Show Channel` 來呼出`Channel` 管理向导，该想到提供的功能点：
-* `Channel`和`Collection`的展示   
-* `Channel`的添加、编辑、删除
-* `Collection`的添加、编辑、删除
+* `Channel`和`Collection`的展示, 如 图 1-13   
+* `Channel`的添加、编辑、删除, 如 图 1-14
+* `Collection`的添加、编辑、删除, 如 图 1-15
 * `Channel` 操作时的辅助代码生成，包括`Erlang文件`、`页面模板`、`Conf文件中的配置`、`模拟数据模板`
 
 ![Channel Management](https://raw.githubusercontent.com/wiki/RYTong/emp-debugger/images/emp_channel_0.png)
