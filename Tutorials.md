@@ -6,28 +6,52 @@
 ![AtomEdit](https://atom.io/assets/screenshot-main-4c5cc3556882ae7afc01cc8bb20b57cf.gif)
 
 
-Atom 是GitHub推出的新一代的编辑器（A hackable text editor for the 21st Century）. Atom 基于 node.js 、Chromium、CoffeeScript和LESS ，具有极高的拓展性和可用性。
+Atom 是GitHub推出的新一代的编辑器（A hackable text editor for the 21st Century）. Atom 基于 node.js 、Chromium、CoffeeScript和LESS ,具有极高的拓展性和可用性.
 
-在GitHub的官方Blog中描述了Atom的开发背景，“Sublime和TextMate十分方便，但是扩展性不足；另一方面，Emacs和 Vim扩展性很强却需要学习日程工作中很少用到的脚本语言。”因此，他们希望找到一个平衡点，于是就有了Atom这个项目。
+在GitHub的官方Blog中描述了Atom的开发背景,“Sublime和TextMate十分方便,但是扩展性不足;
+另一方面,Emacs和 Vim扩展性很强却需要学习日程工作中很少用到的脚本语言。”因此,他们希望找到一个平衡点,于是就有了Atom这个项目.
 
-作为GitHub的产品，Atom在今年5月宣布开源，开源部分包括[Atom's core](https://github.com/atom/atom)，[apm(Atom Package Manager)](https://github.com/atom/apm)，[Atom Shell](https://github.com/atom/atom-shell) .
+作为GitHub的产品,Atom在今年5月宣布开源,开源部分包括[Atom's core](https://github.com/atom/atom),[apm(Atom Package Manager)](https://github.com/atom/apm),[Atom Shell](https://github.com/atom/atom-shell) .
 
 ### Emp Debugger ![EMP](https://github.com/jcrom/emp-debugger/blob/master/images/emp.png)
 
-EMP是北京融易通信息技术公司自主研发的一个高延展性、高可靠性、兼容多种业务系统和中间件系统、支持多种手机应用平台的企业移动应用平台，可以为现有和未来的移动应用构建一个通用的运行环境。
+EMP是北京融易通信息技术公司自主研发的一个高延展性、高可靠性、兼容多种业务系统和中间件系统、支持多种手机应用平台的企业移动应用平台,可以为现有和未来的移动应用构建一个通用的运行环境。
 
-同时，为了增加EMP组件的开发和测试速度， 我们决定开发一个基于Atom 并且包含EMP 组件快速生成逻辑的插件，这就是Emp Debugger。
+同时,为了增加EMP组件的开发和测试速度, 我们决定开发一个基于Atom 并且包含EMP 组件快速生成逻辑的插件,这就是Emp Debugger。
 
 ## 安装
 ### Atom 
 
-Atom 官网提供了不同平台的安装包，你可以直接下载安装包安装（平台自适配），Atom下载地址：
+Atom 官网提供了不同平台的安装包,你可以直接下载安装包安装（平台自适配）,Atom下载地址：
 
 [Atom](https://atom.io/)
 
-如果你没有你是用的平台或者你想要定制自己的Atom，那么你也可以通过自己编译源码，来获得对应的安装包，Atom 源码地址：
+如果你没有你是用的平台或者你想要定制自己的Atom,那么你也可以通过自己编译源码,来获得对应的安装包,Atom 源码地址：
 
 [atom/atom repository](https://github.com/atom/atom)
 
-### Emp Debugger
+### Emp Debugger 安装
+1. 如果你已经安装完atom,打开atom并看到如下画面
+![Tutorials_1](images/tutorial_1.png)
 
+2. 打开Atom 的配置 界面, Mac系统通过：`Atom->Preferences...  cmd+, `来打开
+![Tutorials_2](images/tutorial_2.png)
+
+3. 点击Setting界面左侧的 **Packages** 按键,进入 APM包管理界面,在这里,你可以找到自己已经安装的Apm包,安装包的更新以及一些推荐的包
+![Tutorials_3](images/tutorial_3.png)
+
+4. 在包管理界面下，搜索安装包的框中 输入 `emp` ,一般出现的第一个包即为 `Emp Debugger`,点击`install` 來安装该插件
+![Tutorials_4](images/tutorial_4.png)
+
+5. 安装完 `Emp Debugger`之后,可以点击插件详情中的`Learn more` 來查看插件的wiki, 可以点击插件详情中的`setting` 来查看插件的相关信息(也可以通过左侧边框中的 `Filter packages` 来查找已安装的插件)
+![Tutorials_5](images/tutorial_5.png)
+
+6. 在插件详情中可以看到插件相关的 快捷键信息 
+![Tutorials_6](images/tutorial_6.png)
+
+7. 在详情的底部,可以看到插件相关的打码补全片段关键字
+![Tutorials_7](images/tutorial_7.png)
+
+8. 到这 `Emp Debugger`的安装已经完成了,如果想要了解更多关于`Emp Debugger` 的信息，请关注`Emp Debugger`的wiki.
+
+## 插件使用前的环境准备
