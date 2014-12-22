@@ -40,7 +40,7 @@ Atom 官网提供了不同平台的安装包,你可以直接下载安装包安�
 3. 点击`Setting`界面左侧的 **Packages** 按键,进入 APM包管理界面,在这里,你可以找到自己已经安装的Apm包,安装包的更新以及一些推荐的包
 ![Tutorials_3](images/tutorial_3.png)
 
-4. 在包管理界面下，搜索安装包的框中 输入 `emp` ,一般出现的第一个包即为 `Emp Debugger`,点击`install` 來安装该插件
+4. 在包管理界面下，搜索安装包的框中 输入 `emp` ,一般出现的第一个包即为 `Emp Debugger`,点击`install` 來安装该插件,安装时间时网络情况而定,另因为`Emp Debugger` 依赖一些npm包,所以`Emp Debugger`安装完成之后,约莫几分钟之后才能使用
 ![Tutorials_4](images/tutorial_4.png)
 
 5. 安装完 `Emp Debugger`之后,可以点击插件详情中的`Learn More` 來查看插件的wiki, 可以点击插件详情中的`Settings` 来查看插件的相关信息(也可以通过左侧边框中的 `Filter packages` 来查找已安装的插件)
@@ -65,5 +65,8 @@ Atom 官网提供了不同平台的安装包,你可以直接下载安装包安�
 4. Android或者Ios的SDK+ 打开`Emp Debugger`调试功能的客户端安装包，但是不强制
 
 推荐安装：
+
 1. Nodejs: Atom使用`Nodejs` 开发,如果你使用的是源码编译安装,则需要安装 [NodeJs](http://www.nodejs.org/)
 2. Coffee Script: Atom的插件基于`Coffee Script` 开发,如果你对插件开发感兴趣,可以安装完`NodeJs`之后通过如下命令安装:`npm install -g coffee-script`
+
+## 使用
