@@ -55,3 +55,15 @@ Atom 官网提供了不同平台的安装包,你可以直接下载安装包安�
 8. 到这 `Emp Debugger`的安装已经完成了,如果想要了解更多关于`Emp Debugger` 的信息，请关注`Emp Debugger`的wiki.
 
 ## 插件使用前的环境准备
+
+### 插件使用
+`Emp Debugger` 使用依赖环境：
+
+1. Atom  这句是废话···
+2. `Erlang` 因为Atom中的部分逻辑是基于`Erlang`实现的 ，所以如果想要是用完整功能，请安装[Erlang](http://www.erlang.org/download.html) (`Erlang version > R15B`)
+3. Ewp + App：推荐使用安装过`ewp`的环境，但是不强制 （`win32` 无要求）
+4. Android或者Ios的SDK+ 打开`Emp Debugger`调试功能的客户端安装包，但是不强制
+
+推荐安装：
+1. Nodejs: Atom使用`Nodejs` 开发,如果你使用的是源码编译安装,则需要安装 [NodeJs](http://www.nodejs.org/)
+2. Coffee Script: Atom的插件基于`Coffee Script` 开发,如果你对插件开发感兴趣,可以安装完`NodeJs`之后通过如下命令安装:`npm install -g coffee-script`
