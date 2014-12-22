@@ -24,7 +24,7 @@ EMP是北京融易通信息技术公司自主研发的一个高延展性、高�
 
 Atom 官网提供了不同平台的安装包,你可以直接下载安装包安装（平台自适配）,Atom下载地址：
 
-[Atom](https://atom.io/)
+[Atom](https://atom.io/)`(Atom Version > v0.150.0)`
 
 如果你没有你是用的平台或者你想要定制自己的Atom,那么你也可以通过自己编译源码,来获得对应的安装包,Atom 源码地址：
 
@@ -70,3 +70,4 @@ Atom 官网提供了不同平台的安装包,你可以直接下载安装包安�
 2. Coffee Script: Atom的插件基于`Coffee Script` 开发,如果你对插件开发感兴趣,可以安装完`NodeJs`之后通过如下命令安装:`npm install -g coffee-script`
 
 ## 使用
+### 界面介绍
