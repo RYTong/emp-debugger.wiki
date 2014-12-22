@@ -31,19 +31,19 @@ Atom 官网提供了不同平台的安装包,你可以直接下载安装包安�
 [atom/atom repository](https://github.com/atom/atom)
 
 ### Emp Debugger 安装
-1. 如果你已经安装完atom,打开atom并看到如下画面
+1. 如果你已经安装完Atom,打开Atom并看到如下画面
 ![Tutorials_1](images/tutorial_1.png)
 
 2. 打开Atom 的配置 界面, Mac系统通过：`Atom->Preferences...  cmd+, `来打开
 ![Tutorials_2](images/tutorial_2.png)
 
-3. 点击Setting界面左侧的 **Packages** 按键,进入 APM包管理界面,在这里,你可以找到自己已经安装的Apm包,安装包的更新以及一些推荐的包
+3. 点击`Setting`界面左侧的 **Packages** 按键,进入 APM包管理界面,在这里,你可以找到自己已经安装的Apm包,安装包的更新以及一些推荐的包
 ![Tutorials_3](images/tutorial_3.png)
 
 4. 在包管理界面下，搜索安装包的框中 输入 `emp` ,一般出现的第一个包即为 `Emp Debugger`,点击`install` 來安装该插件
 ![Tutorials_4](images/tutorial_4.png)
 
-5. 安装完 `Emp Debugger`之后,可以点击插件详情中的`Learn more` 來查看插件的wiki, 可以点击插件详情中的`setting` 来查看插件的相关信息(也可以通过左侧边框中的 `Filter packages` 来查找已安装的插件)
+5. 安装完 `Emp Debugger`之后,可以点击插件详情中的`Learn More` 來查看插件的wiki, 可以点击插件详情中的`Settings` 来查看插件的相关信息(也可以通过左侧边框中的 `Filter packages` 来查找已安装的插件)
 ![Tutorials_5](images/tutorial_5.png)
 
 6. 在插件详情中可以看到插件相关的 快捷键信息 
