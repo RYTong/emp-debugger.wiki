@@ -3,6 +3,7 @@
 
 ## User's Guide
 ### Getting Started
+* [[Installing|Installing]]
 * [[Feature|Feature]]
 * [[Quick Started|Quick Started]]
 * [[Change Log|Change Log]]
