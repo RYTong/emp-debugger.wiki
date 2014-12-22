@@ -6,6 +6,7 @@
 * [[Feature|Feature]]
 * [[Quick Started|Quick Started]]
 * [[Change Log|Change Log]]
+* [[Tutorials|Tutorials]]
 
 
 
