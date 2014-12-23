@@ -70,4 +70,27 @@ Atom 官网提供了不同平台的安装包,你可以直接下载安装包安�
 2. Coffee Script: Atom的插件基于`Coffee Script` 开发,如果你对插件开发感兴趣,可以安装完`NodeJs`之后通过如下命令安装:`npm install -g coffee-script`
 
 ## 使用
-### 界面介绍
+### Atom 界面介绍
+如果你是初次使用`Atom`,那么你看到的界面或许是这样的：
+![Tutorials_1](images/tutorial_1.png)
+
+你可以通过`File->Open File...` 或者 `Cmd+O` 来打开新的工程(文件夹或者文件),打开之后,你看到的界面是这样的:
+
+![Tutorials_8](images/tutorial_8.png) 
+
+另外你可以通过 `View -> Developer -> Toggle Developer Tools` 或者 `Cmd+alt+i` 来打开开发者工具,是不是和浏览器的Debug工具很像
+![Tutorials_9](images/tutorial_9.png) 
+
+这之上就是Atom的基本使用界面
+
+### Emp Debugger 界面介绍
+了解Atom的基本界面之后,你可以 通过`Emp -> Setting View` 或者 `ctrl+alt+s`:
+`Emp Debugger `插件以一种操作面板的方式悬浮与编辑域上面.`Emp Debugger ` 根据功能组成,分成了两个分页,分别是 `Debugger ` 和`Emp App `.
+
+![Tutorials_10](images/tutorial_10.png) 
+
+其中 `Debugger ` 中的是`Emp` 的页面调试功能集合, 使用时需要 特定的,打开`Debugger` 功能的客户端支持,主要用于`Emp` 开发工程中的实时页面调试.
+![Tutorials_11](images/tutorial_11.png) 
+
+
+
