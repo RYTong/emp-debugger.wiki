@@ -93,4 +93,5 @@ Atom 官网提供了不同平台的安装包,你可以直接下载安装包安�
 ![Tutorials_11](images/tutorial_11.png) 
 
 
-
+`Emp App `中的是 应用逻辑操作相关的功能集合,同时对于不同的 使用环境,`Emp App ` 也分为两个分页,分别为`Start Local App `和` Connect Remote Node`.其中 `Start Local App ` 为本地App 的相关操作几个, ` Connect Remote Node` 为连接远程App 节点的相关操作集合.
+![Tutorials_12](images/tutorial_12.png) 
