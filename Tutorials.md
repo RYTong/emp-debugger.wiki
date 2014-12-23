@@ -69,7 +69,7 @@ Atom 官网提供了不同平台的安装包,你可以直接下载安装包安�
 1. Nodejs: Atom使用`Nodejs` 开发,如果你使用的是源码编译安装,则需要安装 [NodeJs](http://www.nodejs.org/)
 2. Coffee Script: Atom的插件基于`Coffee Script` 开发,如果你对插件开发感兴趣,可以安装完`NodeJs`之后通过如下命令安装:`npm install -g coffee-script`
 
-## 使用
+## Atom介绍
 ### Atom 界面介绍
 如果你是初次使用`Atom`,那么你看到的界面或许是这样的：
 ![Tutorials_1](images/tutorial_1.png)
@@ -84,7 +84,8 @@ Atom 官网提供了不同平台的安装包,你可以直接下载安装包安�
 这之上就是Atom的基本使用界面
 
 ### Emp Debugger 界面介绍
-了解Atom的基本界面之后,你可以 通过`Emp -> Setting View` 或者 `ctrl+alt+s`:
+了解Atom的基本界面之后,你可以 通过`Emp -> Setting View` 或者 `ctrl+alt+s`来调出`Emp Debugger `.
+
 `Emp Debugger `插件以一种操作面板的方式悬浮与编辑域上面.`Emp Debugger ` 根据功能组成,分成了两个分页,分别是 `Debugger ` 和`Emp App `.
 
 ![Tutorials_10](images/tutorial_10.png) 
@@ -95,3 +96,37 @@ Atom 官网提供了不同平台的安装包,你可以直接下载安装包安�
 
 `Emp App `中的是 应用逻辑操作相关的功能集合,同时对于不同的 使用环境,`Emp App ` 也分为两个分页,分别为`Start Local App `和` Connect Remote Node`.其中 `Start Local App ` 为本地App 的相关操作几个, ` Connect Remote Node` 为连接远程App 节点的相关操作集合.
 ![Tutorials_12](images/tutorial_12.png) 
+![Tutorials_13](images/tutorial_13.png) 
+
+## 通过Emp Debugger 来开发你的Emp App应用
+### 创建 Emp App 应用
+1. 通过`ctrl+alt+s`来调出`Emp Debugger `,并选择  `Emp App `分页.
+找到分页中的  ` Create App Wizard`,点击 `Create A Emp App ` 按键,來调出App创建向导
+
+![Tutorials_14](images/tutorial_14.png) 
+
+2. 向导页面中的输入项包括 App名称,App 路径, `Ewp路径`三项,其中 App名称和App生成路径(路径结尾如果不为App名称,则声称以App名称为名的文件夹)为必须输入项, `Ewp路径`为选输项.
+`Ewp路径` 为系统中安装的`Ewp`或者`Ewp源码`的路径, 默认为 `/usr/local/lib/ewp`,该步的配置会决定生成App启动时,寻找`Ewp`的路径
+
+3. 完成上述操作之后,点击`Ok`按键,來结束整个创建过程.
+
+4. 在创建完成后, App 工程会自动打开
+![Tutorials_15](images/tutorial_15.png) 
+
+
+### 编译并启动App 
+现在你已经创建完一个`Emp App`,接下来你需要编译的App工程,并启动他们,注意本条教程只适用于 `Linux Or MacOs` 系统,如果为`Win32`系统,请自行在虚拟机下编译.
+#### `Linux MacOs`系统下
+1. 通过`ctrl+alt+s`来调出`Emp Debugger `,并选择  `Emp App `分页.
+选择 `Start Local App ` 子分页(该分页为默认分页), 这是你能看到控制台上不同的按键,这些按键对应的功能如下:
+   * `Config App` 初始化App相关配置
+   * `Make App` 编译整个App
+   * `Start App` 启动App
+   * `Stop App` 停止启动后的App
+   * `C_App` 用于运行时的编译
+   * `Import Menu` 用于运行后`Channel`的导入
+   
+2. 首先,我们需要初始化我们刚创建的App工程,点击控制台上的 `Config App`按键.这是推荐通过`cmd+alt+i`打开开发者工具,并选到console分页上来查看日志.
+
+
+3. 价差日志,如果没有错误,点击控制台上的`Make App` 按键,进行编译.检查日志,查看是否有错误.因为日志输出为erl进城输出,所以错误信息和普通提示信息颜色相同,错误不容易识别,需要仔细辨认.
