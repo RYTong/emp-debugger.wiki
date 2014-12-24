@@ -164,6 +164,7 @@ Atom 官网提供了不同平台的安装包,你可以直接下载安装包安�
 ![Tutorials_25](images/tutorial_25.png)
 
 ## 创建业务流程
+### 创建一个测试业务流程
 现在你已经有一个正在运行的`Emp App`工程,但是这个工程现在是空的,是时候为他添加一些业务逻辑了!
 1. 若果你的服务已经启动,则可以忽略本部.如果没有,则通过`ctrl+alt+s`来调出`Emp Debugger `,还是选择  `Emp App `分页,然后首先通过`Start App` 來启动App.
 
@@ -180,5 +181,24 @@ Atom 官网提供了不同平台的安装包,你可以直接下载安装包安�
     * 填写业务逻辑单元信息,如果你拥有`Procedure/Adapter`配置,那么在此刻可以为每一步逻辑添加上.如果没有,建议把参数置空
     * 如果业务逻辑单元有其他的参数,可以通过下方的参数配置添加
     ![Tutorials_28](images/tutorial_28.png)
+5. 添加完成后,点击下方的`Ok` 按键來结束整个流程.之后可以看到,先添加的`Channel` 出现在列表中.
+   Ps:如果这是第一个添加的`Channel`,那么他会成为业务流程中的第一个业务.入口在工程下的`/public/www/entrance.xhtml`中设置
+![Tutorials_29](images/tutorial_29.png)
 
+6. 如果需要在后续页面中显示九宫格,则可以在`Collection`操作页面中加入刚添加的`Channel`
+   * 点击`Collection`页面中的`Edit`按键,对选中的`Collection`进行编辑
+   * 可以再下方列表中, 为`Collection`添加子项
+    ![Tutorials_30](images/tutorial_30.png)
+   * 编辑完成之后点击下方的`Ok`,来完成编辑
+   * 可以看到,添加的`Channel`出现在左侧的'Collection'树下
+    ![Tutorials_31](images/tutorial_31.png)
+
+7. 到这一步,一个`Channel`业务逻辑就完成了
+
+### 运行刚创建的业务逻辑
+在这时, 你已经生完一个业务逻辑了,那么赶快测试一下他吧.
+1. 若果你的服务已经启动,则可以忽略本部.如果没有,则通过`ctrl+alt+s`来调出`Emp Debugger `,还是选择  `Emp App `分页,然后首先通过`Start App` 來启动App.
+2. 因为刚刚添加的业务逻辑中包含有 `Erlang` 代码,我们需要先进行编译之后,确认没有错误之后,进行下一步.所以,点击App控制按键中的`C_App` 来对运行时的App工程进行编译
+3. 打开模拟器(已安装客户端),点击进入之后即可看到看到刚添加的业务逻辑
+![Tutorials_33](images/tutorial_33.png)
 
