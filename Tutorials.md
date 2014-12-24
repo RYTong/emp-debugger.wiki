@@ -162,3 +162,23 @@ Atom 官网提供了不同平台的安装包,你可以直接下载安装包安�
 
 如果出现以下界面,则为连接失败,如果失败,则应该检查节点名(如节点名应该用长名还是短名,cookie是否正确等),來判断节点直接是否能够通信
 ![Tutorials_25](images/tutorial_25.png)
+
+## 创建业务流程
+现在你已经有一个正在运行的`Emp App`工程,但是这个工程现在是空的,是时候为他添加一些业务逻辑了!
+1. 若果你的服务已经启动,则可以忽略本部.如果没有,则通过`ctrl+alt+s`来调出`Emp Debugger `,还是选择  `Emp App `分页,然后首先通过`Start App` 來启动App.
+
+2. 点击 `Emp App `分页下的  `Show Channel`按键,这时候会弹出 `Channel` 展现页面,如图
+![Tutorials_26](images/tutorial_26.png)
+
+3. `Channel`展现页面分为三部分,分别为左侧的`Channel树状结构图`,`Collection 列表`相关操作按键,`Channel 列表`相关操作按键,现在我们点击`Channel 列表`右侧的`Add...` 按键来添加一个新的业务.
+![Tutorials_27](images/tutorial_27.png)
+
+4. `Channel`添加的页面和`Emp 管理平台`的`Channel`添加页面相同,如果你使用过的,会很快上手.
+    * 分别输入`Channel Id`和`Channel Name`.
+    * `Channel类型`现在只支持`适配类型`,默认选择适配即可
+    * 准备添加业务逻辑单元,如果有适配问题,可以在此选择平台和分辨率.ps:分辨率和平台的选项可以再 安装插件的详情页面中配置,详见`安装->Emp Debugger安装中介绍`
+    * 填写业务逻辑单元信息,如果你拥有`Procedure/Adapter`配置,那么在此刻可以为每一步逻辑添加上.如果没有,建议把参数置空
+    * 如果业务逻辑单元有其他的参数,可以通过下方的参数配置添加
+    ![Tutorials_28](images/tutorial_28.png)
+
+
