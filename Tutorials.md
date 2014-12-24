@@ -118,15 +118,47 @@ Atom 官网提供了不同平台的安装包,你可以直接下载安装包安�
 现在你已经创建完一个`Emp App`,接下来你需要编译的App工程,并启动他们,注意本条教程只适用于 `Linux Or MacOs` 系统,如果为`Win32`系统,请自行在虚拟机下编译.
 #### `Linux MacOs`系统下
 1. 通过`ctrl+alt+s`来调出`Emp Debugger `,并选择  `Emp App `分页.
-选择 `Start Local App ` 子分页(该分页为默认分页), 这是你能看到控制台上不同的按键,这些按键对应的功能如下:
+选择 `Start Local App ` 子分页(该分页为默认分页), 这时你能看到控制台上不同的按键,这些按键对应的功能如下:
    * `Config App` 初始化App相关配置
    * `Make App` 编译整个App
    * `Start App` 启动App
    * `Stop App` 停止启动后的App
    * `C_App` 用于运行时的编译
    * `Import Menu` 用于运行后`Channel`的导入
+   * `Run Erl Term` 用于运行`Erlang`语句,例如想要调用`test:test().`,则直接输入后,点击按键即可
+![Tutorials_16](images/tutorial_16.png) 
    
 2. 首先,我们需要初始化我们刚创建的App工程,点击控制台上的 `Config App`按键.这是推荐通过`cmd+alt+i`打开开发者工具,并选到console分页上来查看日志.
+![Tutorials_17](images/tutorial_17.png) 
 
+3. 查看日志,如果没有错误,点击控制台上的`Make App` 按键,进行编译.检查日志,查看是否有错误.因为日志输出为erl进城输出,所以错误信息和普通提示信息颜色相同,错误不容易识别,需要仔细辨认.
+![Tutorials_21](images/tutorial_21.png) 
 
-3. 价差日志,如果没有错误,点击控制台上的`Make App` 按键,进行编译.检查日志,查看是否有错误.因为日志输出为erl进城输出,所以错误信息和普通提示信息颜色相同,错误不容易识别,需要仔细辨认.
+4. 检查编译结果,如果没有错误,点击控制台上的`Start App` 按键,进行启动.等待启动完成,几秒后查看日志,如果出现`app start success`的字样,则启动成功
+![Tutorials_19](images/tutorial_19.png) 
+
+5. 如果需要停止启动的app,可以点击控制台上的`Stop App` 按键,來停止服务. 也可以直接关闭当前Atom 的窗口,窗口关闭后App进程会随着Atom进程一起消亡.
+![Tutorials_20](images/tutorial_20.png) 
+![Tutorials_22](images/tutorial_22.png) 
+
+6. 在app启动的同时,可以点击控制台上的`Import Menu` 来导入`channel`.
+7. 综上, 就是类linux环境下的app操作
+
+#### `win32` 环境下的远程连接
+在`win32`环境下, `emp`服务端环境并无法运行,开发者主要通过虚拟机来对`win32`下开发程序进行调试和运行.在这种情况下,为了简化开发者的调试流程,我们参考了 `eclipse erlide` 的方法,通过`远程节点`使 Atom与 `emp服务`进行连接,从而实现部分联调功能.具体使用流程:
+
+1. 首先需要在虚拟机中启动`emp服务`,再启动服务的同时,你可以通过 `node().` 來获得该节点的名称,如下图:
+![Tutorials_23](images/tutorial_23.png) 
+
+2. 在Atom环境下,通过`ctrl+alt+s`来调出`Emp Debugger `,并选择  `Emp App `分页.
+选择 `Connect Remote Node` 子分页, 这时你能看下面的界面:
+![Tutorials_13](images/tutorial_13.png) 
+
+其中`Ewp Node` 就是第一步中启动`emp服务`时,通过`node().`获得的节点名称.
+`Ewp Cookie`,是节点的`Cookie`,如果在你不明白这是什么的情况下,一般不需要修改.
+
+3. 在确认参数后,可以直接点击 `Connect`按键來连接远程节点,如果出现以下界面,则为连接成功
+![Tutorials_24](images/tutorial_24.png)
+
+如果出现以下界面,则为连接失败,如果失败,则应该检查节点名(如节点名应该用长名还是短名,cookie是否正确等),來判断节点直接是否能够通信
+![Tutorials_25](images/tutorial_25.png)
