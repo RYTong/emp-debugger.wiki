@@ -197,8 +197,62 @@ Atom 官网提供了不同平台的安装包,你可以直接下载安装包安�
 
 ### 运行刚创建的业务逻辑
 在这时, 你已经生完一个业务逻辑了,那么赶快测试一下他吧.
+
 1. 若果你的服务已经启动,则可以忽略本部.如果没有,则通过`ctrl+alt+s`来调出`Emp Debugger `,还是选择  `Emp App `分页,然后首先通过`Start App` 來启动App.
+
 2. 因为刚刚添加的业务逻辑中包含有 `Erlang` 代码,我们需要先进行编译之后,确认没有错误之后,进行下一步.所以,点击App控制按键中的`C_App` 来对运行时的App工程进行编译
+
 3. 打开模拟器(已安装客户端),点击进入之后即可看到看到刚添加的业务逻辑
 ![Tutorials_33](images/tutorial_33.png)
+
+## 页面实时调试
+如果你已经完成上述步骤,那你肯定已经有了自己的工程和业务逻辑,那么是时候开始对你的逻辑页面进行编写了,下面,我们就来了解一下如何使用Atom来进行页面调试.
+### 开启调试服务
+1. 通过`ctrl+alt+s`来调出`Emp Debugger `,选择  `Debugger `分页, 你可以导入画面
+![Tutorials_11](images/tutorial_11.png)
+
+2. 其中`Host` 为调试服务的地址, `Port` 为调试服务的地址, 你可以填上指定的Ip地址和未被占用的端口,如果Ip地址为空,则会监听所有`Host`地址
+
+3. 配置完成后,点击`Start Server` 按键,来启动调试服务,启动服务后,会有一调试功能的按键:
+  * `Live Preview` 上送本地调试页面
+  * `Enable Views` 下行的客户端页面 (客户端显示过得页面代码)
+  * `Enable Lua` 下行的客户端脚本(对应页面的脚本,同上条相同,都为客户端显示过得)
+![Tutorials_34](images/tutorial_34.png)
+
+4. 调试服务就已经启动完成了,这时打开带`Debugger`功能的客户端.可以看到,客户端中有两个输入框,其中`editor` 为调试服务的地址,在其中输入刚启动的调试服务地址即可,端口默认为7003,若果相同则地址可以不加端口,否则,地址需要带上指定端口.`ewp` 为`emp app`地址,填入对应地址即可.
+![Tutorials_35](images/tutorial_35.png)
+
+5. 客户端配置完成后,并已经启动调试服务和`emp`服务,那么可以点击`connect`,这是你会看到首页,你可以直接点击访问來进入到业务逻辑中.
+Ps:首页为入口页,刚才我们就在入口页定义了其实业务逻辑的Id
+![Tutorials_36](images/tutorial_36.png)
+
+6. 这是你已经看到了业务逻辑的首页面, 同时我们在Atom中打开对应的页面文件(`app/public/www/resource_dev`下的对应平台, 例如我们的当前文件在`ebank/public/www/resource_dev/common/channels/test/xhtml`).
+
+如果你的模板页面是通过Atom插件生成,那么你可以直接从下行页面代码中获取到对应文件的实体,方法为:
+   * 点击调试服务页面中的`Enable Views` 按键来获取下行报文列表
+     ![Tutorials_39](images/tutorial_39.png)
+   * 页面列表的顺序就是页面展现的次序,你可以选择最上方的一个(当前显示)页面,来跳转到页面的试题内容
+     ![Tutorials_38](images/tutorial_38.png)
+
+7. 我们可以对页面进行一些修改,修改完成后,点击 `Live Preview `来同步代码的变更.
+   * 添加代码
+     ![Tutorials_40](images/tutorial_40.png)
+   * 点击 `Live Preview `同步
+     ![Tutorials_41](images/tutorial_41.png)
+
+   * 查看修改后的结果,并重复上述过程
+
+8. 同时我们可以在页面脚本中添加打印语句,来获取实时的变量情况:
+   * 在页面脚本中,为刚才的添加的按键添加对应的函数
+   
+   * 点击 `Show Log `打开日志显示界面
+     ![Tutorials_42](images/tutorial_42.png)
+
+   * 点击 `Live Preview `同步
+
+   * 查看修改后的结果,并重复上述过程
+     ![Tutorials_43](images/tutorial_43.png)
+ 
+   * 还可以通过右侧的`LogColor `Selector 来为日志选择不同的颜色
+     ![Tutorials_44](images/tutorial_44.png)
 
