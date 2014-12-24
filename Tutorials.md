@@ -154,8 +154,8 @@ Atom 官网提供了不同平台的安装包,你可以直接下载安装包安�
 选择 `Connect Remote Node` 子分页, 这时你能看下面的界面:
 ![Tutorials_13](images/tutorial_13.png) 
 
-其中`Ewp Node` 就是第一步中启动`emp服务`时,通过`node().`获得的节点名称.
-`Ewp Cookie`,是节点的`Cookie`,如果在你不明白这是什么的情况下,一般不需要修改.
+  * 其中`Ewp Node` 就是第一步中启动`emp服务`时,通过`node().`获得的节点名称.
+  * `Ewp Cookie`,是节点的`Cookie`,如果在你不明白这是什么的情况下,一般不需要修改.
 
 3. 在确认参数后,可以直接点击 `Connect`按键來连接远程节点,如果出现以下界面,则为连接成功
 ![Tutorials_24](images/tutorial_24.png)
