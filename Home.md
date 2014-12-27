@@ -27,7 +27,7 @@ EMP是北京融易通信息技术公司自主研发的一个高延展性、高�
 * [[Quick Started|Quick Started]]
 * [[Change Log|Change Log]]
 * [[Tutorials|Tutorials]]
-
+* [[FAQ|FAQ]] - check this out first.
 
 
 
