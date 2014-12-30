@@ -1,5 +1,21 @@
 ![EMP](https://github.com/jcrom/emp-debugger/blob/master/images/emp.png)
 # Emp Debugger Package Change Log
+
+## Version 0.6.2
+修复bug, 去掉无用的`erlc`参数, 避免`Erlang R17`下的报错
+
+## Version 0.6.1
+修复bug,去掉无用的引用文件
+
+## Version 0.6.0
+### 资源打包
+1. 提供普通资源打包功能
+2. 提供插件包打包功能
+
+## Version 0.5.0
+### App操作
+1. 添加远程节点连接,用于支持win32下调试. 通过远程及节点连接,可以同步部分操作.
+
 ## Version 0.4.0
 #### Channel 操作
 1. 添加`channel` 的添加，删除，修改操作
