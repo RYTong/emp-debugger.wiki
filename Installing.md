@@ -6,7 +6,7 @@ Atom 官网提供了不同平台的安装包,你可以直接下载安装包安�
 
 [Atom](https://atom.io/) `(Atom Version > v0.150.0)`
 
-如果你没有你是用的平台或者你想要定制自己的Atom,那么你也可以通过自己编译源码,来获得对应的安装包,Atom 源码地址：
+如果你想要定制自己的Atom，那么也可以通过自己编译源码，来获得对应的安装包。Atom 源码地址：
 
 [atom/atom repository](https://github.com/atom/atom)
 
@@ -33,6 +33,8 @@ Atom 官网提供了不同平台的安装包,你可以直接下载安装包安�
 ![Tutorials_7](images/tutorial_7.png)
 
 8. 到这 `Emp Debugger`的安装已经完成了,如果想要了解更多关于`Emp Debugger` 的信息，请关注`Emp Debugger`的wiki.
+
+9. 安装后，如果进行erlang或者lua的开发，可以进入Atom Preferences，选择安装language-erlang和language-lua的package。
 
 ## 插件使用前的环境准备
 
