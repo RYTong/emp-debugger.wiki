@@ -1,4 +1,4 @@
-![EMP](images/emp.png)
+![EMP](https://raw.githubusercontent.com/wiki/RYTong/emp-debugger/images/emp.png)
 # emp-debugger package
 
 ## Home
