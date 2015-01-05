@@ -1,4 +1,4 @@
-![EMP](https://github.com/jcrom/emp-debugger/blob/master/images/emp.png)
+![EMP](images/emp.png)
 # Emp Debugger Package Change Log
 
 ## Version 0.6.3
