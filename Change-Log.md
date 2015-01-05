@@ -1,6 +1,11 @@
 ![EMP](https://github.com/jcrom/emp-debugger/blob/master/images/emp.png)
 # Emp Debugger Package Change Log
 
+## Version 0.6.3
+1. 修复bug, 去掉App 初始化时的`--with-mysql` 参数.
+2. 修复bug #31. 为控制面板添加最小宽度.
+3. 添加混合语法(html+lua)支持
+
 ## Version 0.6.2
 修复bug, 去掉无用的`erlc`参数, 避免`Erlang R17`下的报错
 
