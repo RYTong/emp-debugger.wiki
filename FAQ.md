@@ -13,10 +13,10 @@
   1. lua开发：language-lua
   2. erlang开发：language-erlang
   3. 自动补全: autocomplete-plus
-  4. emacs快捷键组合: ![atomic-emacs](https://atom.io/packages/atomic-emacs)
-  5. vim快捷键组合:![vim-mode](https://atom.io/packages/vim-mode)
-  6. 代码小地图:![minimap](https://atom.io/packages/minimap)
-  7. 扁平化的界面主题: ![seti-ui](https://atom.io/themes/seti-ui)
-  8. 定制的语法颜色: ![seti-syntax](https://atom.io/themes/seti-syntax)
-  9. 颜色实时查看: ![color-picker](https://atom.io/packages/color-picker)
+  4. emacs快捷键组合: [[atomic-emacs|https://atom.io/packages/atomic-emacs]]
+  5. vim快捷键组合:[[vim-mode|https://atom.io/packages/vim-mode]]
+  6. 代码小地图:[[minimap|https://atom.io/packages/minimap]]
+  7. 扁平化的界面主题: [[seti-ui|https://atom.io/themes/seti-ui]]
+  8. 定制的语法颜色: [[seti-syntax|https://atom.io/themes/seti-syntax]]
+  9. 颜色实时查看: [[color-picker|https://atom.io/packages/color-picker]]
   
