@@ -26,6 +26,9 @@ Atom 官网提供了不同平台的安装包,你可以直接下载安装包安�
 
 [Atom](https://atom.io/)`(Atom Version > v0.150.0)`
 
+其他的下载地址:
+[Atom Release](https://github.com/atom/atom/releases)
+
 如果你没有你是用的平台或者你想要定制自己的Atom,那么你也可以通过自己编译源码,来获得对应的安装包,Atom 源码地址：
 
 [atom/atom repository](https://github.com/atom/atom)
@@ -255,4 +258,3 @@ Ps:首页为入口页,刚才我们就在入口页定义了其实业务逻辑的I
  
    * 还可以通过右侧的`LogColor `Selector 来为日志选择不同的颜色
      ![Tutorials_44](images/tutorial_44.png)
-
