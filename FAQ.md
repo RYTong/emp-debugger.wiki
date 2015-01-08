@@ -20,3 +20,4 @@
   8. 定制的语法颜色: [[seti-syntax|https://atom.io/themes/seti-syntax]]
   9. 颜色实时查看: [[color-picker|https://atom.io/packages/color-picker]]
   
+  
