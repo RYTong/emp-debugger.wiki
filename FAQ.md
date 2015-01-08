@@ -20,5 +20,9 @@
   8. 定制的语法颜色: [[seti-syntax|https://atom.io/themes/seti-syntax]]
   9. 颜色实时查看: [[color-picker|https://atom.io/packages/color-picker]]
   10. 语法检测: 可以了解 [[Linter|https://atom.io/packages/linter]] 或者 [[atom-lint|https://atom.io/packages/atom-lint]]
+
+4. 如果遇到什么bug造成插件无法正常运转,或者见面错误,请重载Atom. 方法为:菜单下: View->Reload 
+
+   或者快捷键:Mac: `ctrl-alt-cmd-l`, Windows,Linux:`ctrl-alt-r`
   
   
