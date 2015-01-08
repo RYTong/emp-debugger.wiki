@@ -8,3 +8,15 @@
   2. erlang开发：language-erlang
 
 2. 发生错误时可能有错误提示，例如进入Debugger时出现错误信息对话框，也可能没有错误提示，例如启动app时app自动关闭。当发生这种情况的时候，请使用Alt+Cmd+i进入开发工具（Developer Tools），在菜单框中选择Console，这里会显示命令行级别的输出。如果错误的原因是调用外部系统，那么命令行输出会告诉我们原因。
+
+3. 推荐的插件组合:
+  1. lua开发：language-lua
+  2. erlang开发：language-erlang
+  3. 自动补全: autocomplete-plus
+  4. emacs快捷键组合: ![atomic-emacs](https://atom.io/packages/atomic-emacs)
+  5. vim快捷键组合:![vim-mode](https://atom.io/packages/vim-mode)
+  6. 代码小地图:![minimap](https://atom.io/packages/minimap)
+  7. 扁平化的界面主题: ![seti-ui](https://atom.io/themes/seti-ui)
+  8. 定制的语法颜色: ![seti-syntax](https://atom.io/themes/seti-syntax)
+  9. 颜色实时查看: ![color-picker](https://atom.io/packages/color-picker)
+  
