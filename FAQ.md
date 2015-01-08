@@ -19,5 +19,6 @@
   7. 扁平化的界面主题: [[seti-ui|https://atom.io/themes/seti-ui]]
   8. 定制的语法颜色: [[seti-syntax|https://atom.io/themes/seti-syntax]]
   9. 颜色实时查看: [[color-picker|https://atom.io/packages/color-picker]]
+  10. 语法检测: 可以了解 [[Linter|https://atom.io/packages/linter]] 或者 [[atom-lint|https://atom.io/packages/atom-lint]]
   
   
