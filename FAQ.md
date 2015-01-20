@@ -24,5 +24,11 @@
 4. 如果遇到什么bug造成插件无法正常运转,或者见面错误,请重载Atom. 方法为:菜单下: View->Reload 
 
    或者快捷键:Mac: `ctrl-alt-cmd-l`, Windows,Linux:`ctrl-alt-r`
+
+5. 为什么我的页面中lua没有语法着色?
+有以下解决方案:
+1. 手动选择.点击右下角的语法类型,选择`Emp View` 即可. 也可以通过目录选择: Edit->Select Grammar. 之后选择`Emp View` 即可.
+2. 在Setting中,停止`language-html` 语法包即可.
+
   
   
