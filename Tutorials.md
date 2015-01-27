@@ -44,14 +44,13 @@ Atom 官网提供了不同平台的安装包,你可以直接下载安装包安�
 ![Tutorials_3](images/tutorial_3.png)
 
 4. 在包安装界面下，搜索安装包的框中 输入 `emp` ,一般出现的第一个包即为 `Emp Debugger`,点击`install` 來安装该插件,安装时间时网络情况而定.
-
 安装完 `Emp Debugger`之后,可以点击插件详情中的`Settings` 来查看插件的相关信息.
 ![Tutorials_4](images/tutorial_4.png)
 
-5.也可以点击左侧的 `Packages` 来查看已安装的插件
+5. 也可以点击左侧的 `Packages` 来查看已安装的插件
 ![Tutorials_5](images/tutorial_5.png)
 
-6.可以点击插件详情中的`View on Atom.io` 來查看插件的wiki
+6. 可以点击插件详情中的`View on Atom.io` 來查看插件的wiki
 ![Tutorials_5_1](images/tutorial_5_1.png)
 
 7. 在插件详情中可以看到插件相关的 快捷键信息 
