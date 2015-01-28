@@ -22,6 +22,9 @@ EMP是北京融易通信息技术公司自主研发的一个高延展性、高�
 ## 安装
 ### Atom 
 
+Atom依赖环境: 
+  1. Git, 你可以选择直接下载Github 的客户端: [GitHub for Mac](https://mac.github.com/), [GitHub for Windows](https://windows.github.com/), 或者直接安装Git: [Git For Windows](http://msysgit.github.io/), [Git](http://git-scm.com/download/)
+
 Atom 官网提供了不同平台的安装包,你可以直接下载安装包安装（平台自适配）,Atom下载地址：
 
 [Atom](https://atom.io/)`(Atom Version > v0.150.0)`
