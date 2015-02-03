@@ -32,7 +32,7 @@
 
 6. 为什么 `复制` Lua 代码段, 再` 粘贴 `的时候,格式会变乱?
 
-这是因为 Atom 的 Editor 设置中打开了 `Auto Indent On Paste` ,复制时自动缩进功能, 关掉该选项即可.如下图:
+    这是因为 Atom 的 Editor 设置中打开了 `Auto Indent On Paste` ,复制时自动缩进功能, 关掉该选项即可.如下图:
 
-![img](https://github.com/jcrom/emp-debugger/blob/master/images/emp.png)
+![FAQ_1](images/faq_1.png)
   
