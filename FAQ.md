@@ -27,8 +27,12 @@
 
 5. 为什么我的页面中lua没有语法着色?
 有以下解决方案:
-1. 手动选择.点击右下角的语法类型,选择`Emp View` 即可. 也可以通过目录选择: Edit->Select Grammar. 之后选择`Emp View` 即可.
-2. 在Setting中,停止`language-html` 语法包即可.
+  1. 手动选择.点击右下角的语法类型,选择`Emp View` 即可. 也可以通过目录选择: Edit->Select Grammar. 之后选择`Emp View` 即可.
+  2. 在Setting中,停止`language-html` 语法包也可以.
 
-  
+6. 为什么 `复制` Lua 代码段, 再` 粘贴 `的时候,格式会变乱?
+
+这是因为 Atom 的 Editor 设置中打开了 `Auto Indent On Paste` ,复制时自动缩进功能, 关掉该选项即可.如下图:
+
+![img](https://github.com/jcrom/emp-debugger/blob/master/images/emp.png)
   
