@@ -3,6 +3,10 @@
 
 
 ## Now
+1. 修复输入框不显示问题
+2. 重定义日志输入框
+
+## Version 0.6.4
 1. 修复bug, 修改多次点击channel wizard时候, channel和col树重复显示
 2. 修改编辑Colection 时候的报错
 3. 重定义部分按键显示内容
