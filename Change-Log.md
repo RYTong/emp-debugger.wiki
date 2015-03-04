@@ -3,8 +3,10 @@
 
 
 ## Now
-1. 修复输入框不显示问题
-2. 重定义日志输入框
+1. 重构 log 界面,是日志可选, 框体高度可变
+
+## Version 0.6.5
+1. 升级 API 到 API1.0 版本,解决输入框不显示的 bug
 
 ## Version 0.6.4
 1. 修复bug, 修改多次点击channel wizard时候, channel和col树重复显示
