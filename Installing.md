@@ -10,6 +10,10 @@ Atom 官网提供了不同平台的安装包,你可以直接下载安装包安�
 
 [atom/atom repository](https://github.com/atom/atom)
 
+如果你是墙内人员,并且下载速度很慢, 那么推荐百度网盘:
+
+ [Atom 百度网盘](http://yun.baidu.com/s/1qWmIkrE#path=%252Fatom%252F0.190)
+
 ## Emp Debugger 安装
 1. 如果你已经安装完Atom,打开Atom并看到如下画面
 ![Tutorials_1](images/tutorial_1.png)
