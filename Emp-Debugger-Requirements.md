@@ -32,7 +32,7 @@
 
 ## Debug The Atom Package
 
-It would be tedious if you try your package through the `publish-update-run` cycle. So if you want to debug the package from local, it will be convenient to make a symbolic link form you code base to the atom packages' loading path, and the default path is `~/.atom/packages/`. For your sake, you should do `apm install` to install the dependencies, or you may find errors like https://discuss.atom.io/t/cannot-find-module-atom-space-pen-views/15691
+It would be tedious if you try your package through the `publish-update-run` cycle. So if you want to debug the package from local, it will be convenient to make a symbolic link form you code base to the atom packages' loading path, which is `~/.atom/packages/` by default. For your sake, you should do `apm install` to install the dependencies, or you may find errors like https://discuss.atom.io/t/cannot-find-module-atom-space-pen-views/15691
 
 
 
