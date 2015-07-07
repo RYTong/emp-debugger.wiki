@@ -64,6 +64,14 @@ Atom 官网提供了不同平台的安装包,你可以直接下载安装包安�
 
 9. 到这 `Emp Debugger`的安装已经完成了,如果想要了解更多关于`Emp Debugger` 的信息，请关注`Emp Debugger`的wiki.
 
+### Emp Debugger 离线安装
+如果你已经有了插件的安装包(代码), 你可以考到指定路径下,并通过刷新 Atom 来实现插件的可用(`View -> Reload`).
+Mac Os/Linux 路径为:
+`~/.atom/packages`
+
+Win 路径为:
+`C:\User\用户名\.atom\packages` (根据系统不同,可能会有差异. Win Xp 不支持 Atom)
+
 ## 插件使用前的环境准备
 
 ### 插件使用
