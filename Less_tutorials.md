@@ -10,7 +10,7 @@ compress (bool): 压缩 Css 文件
 ## Example
 less/test.less
 ```scss
-// out: ../css/test.css, sourcemap: true, compress: true
+// out: ../css/test.css
 
 @import (inline) "../../../css/atom_default_style.css";
 @import "../../../css/atom_default_style.css";
